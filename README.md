@@ -1,0 +1,30 @@
+# Coefficient Restart
+
+[Interactive recovery bench](https://harsh23kashyap.github.io/coefficient-restart/) · [Actual findings](FINDINGS.md) · [Frozen protocol](PROTOCOL.md)
+
+A reproducible NMF persistence experiment motivated by Daniel D.Lee and H.Sebastian Seung's parts-based representations and multiplicative updates. Can coefficients rounded to zero resume fitting? Inspect source digits, reconstructions, residuals, coefficient snapshots and four solver traces, then export a review note with the underlying evidence.
+
+The practical result favors a standard method: continuous projected gradient reaches the independently enumerated fixed-dictionary reference tolerance on all1,152saved cases. A one-step gradient restart improves the finite-sample mean versus epsilon refill, but loses102of768quantized cases. We do not claim a new algorithm or reproduce the original face/encyclopedia experiments.
+
+## Reproduce locally
+
+Python3.12+ and pinned NumPy. Source inputs are included underCCBY4.0 with attribution; no accounts/models are required.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python study.py
+OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python check.py
+.venv/bin/python build_web.py
+.venv/bin/python -m http.server 4636 --directory web
+```
+
+`analysis/study.npz` preserves fullfloat64dictionary, allcoefficients, losses, references and inputs. The website projection uses12significant digits and is independently compared with every saved case. First/fresh scientific arrays match exactly on the originating machine; wall time is descriptive. SeePROTOCOL.md for budgets, tolerance and inference limits. `verify_release.py` reproduces separately and checks scientific arrays numerically for portability, leaving published evidence unchanged.
+
+## Sources and credit
+
+- Daniel D.Lee and H.Sebastian Seung (1999), *Learning the parts of objects by non-negative matrix factorization*, Nature401:788–791, DOI10.1038/44565.
+- Lee and Seung (2000), [Algorithms for Non-negative Matrix Factorization](https://proceedings.neurips.cc/paper/2000/hash/f9d1152547c0bde01830b7e8bd60024c-Abstract.html), NeurIPS13.
+- E.Alpaydin and C.Kaynak (1998), Optical Recognition of Handwritten Digits, UCI, DOI10.24432/C50P49, [CCBY4.0](https://creativecommons.org/licenses/by/4.0/). See[data attribution](data/ATTRIBUTION.md). Displayed reconstructions are modifications.
+
+No author implementation or paper PDF is redistributed. Standard optimization components, fixed dictionary, finite sample; no classification, population generalization or joint-NMF global-optimality claim.

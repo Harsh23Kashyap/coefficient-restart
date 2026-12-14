@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "cases": 1152,
+  "arms": 4608,
+  "snapshots": 27648,
+  "maximum_coefficient_difference": 5.000000413701855e-12,
+  "precision": "12 significant digits"
+}

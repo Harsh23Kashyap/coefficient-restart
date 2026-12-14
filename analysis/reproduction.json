@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "max_array_differences": {
+    "dictionary": 0.0,
+    "trace": 0.0,
+    "loss": 0.0,
+    "reference_h": 0.0,
+    "reference_loss": 0.0,
+    "quantized": 0.0,
+    "test": 0.0,
+    "norm": 0.0
+  },
+  "summary_and_check_byte_identical": true,
+  "sealed_inputs_unchanged": 8,
+  "timings_compared": false
+}

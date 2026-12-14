@@ -1,0 +1,44 @@
+{
+  "cases": 1152,
+  "quantized_primary_cases": 768,
+  "traces": 4608,
+  "dense_gram_updates_per_arm": 120,
+  "primary_mean_normalized_excess_decrease": 2.806590397034238e-05,
+  "candidate_wins": 338,
+  "candidate_losses": 102,
+  "candidate_ties": 328,
+  "method_order": [
+    "mu",
+    "epsilon_mu",
+    "one_pg_mu",
+    "pg"
+  ],
+  "interpretation": "Finite fixed-dictionary reconstruction sample, not classification, novel optimization or full paper reproduction."
+}
+{
+  "passed": true,
+  "reference_pairs": 384,
+  "traces_checked": 4608,
+  "states_checked": 557568,
+  "max_trace_absolute_error": 0.0,
+  "max_reference_absolute_error": 2.6645352591003757e-15,
+  "final_traces_meeting_projected_kkt_1e_5": 2653,
+  "scope": "Independent original-space support enumeration, all saved objective traces and primary counts. Does not prove generalization or joint NMF global optimality."
+}
+All1152case projections checked
+{
+  "passed": true,
+  "max_fresh_array_differences": {
+    "dictionary": 0.0,
+    "trace": 0.0,
+    "loss": 0.0,
+    "reference_h": 0.0,
+    "reference_loss": 0.0,
+    "quantized": 0.0,
+    "test": 0.0,
+    "norm": 0.0
+  },
+  "rtol": 1e-08,
+  "atol": 1e-08,
+  "published_assets_unchanged": true
+}

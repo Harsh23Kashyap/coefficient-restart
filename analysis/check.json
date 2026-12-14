@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "reference_pairs": 384,
+  "traces_checked": 4608,
+  "states_checked": 557568,
+  "max_trace_absolute_error": 0.0,
+  "max_reference_absolute_error": 2.6645352591003757e-15,
+  "final_traces_meeting_projected_kkt_1e_5": 2653,
+  "scope": "Independent original-space support enumeration, all saved objective traces and primary counts. Does not prove generalization or joint NMF global optimality."
+}
