@@ -16,6 +16,7 @@ python3 -m venv .venv
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python study.py
 OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python check.py
 .venv/bin/python build_web.py
+.venv/bin/python version_assets.py
 .venv/bin/python -m http.server 4636 --directory web
 ```
 

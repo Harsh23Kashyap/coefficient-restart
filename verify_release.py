@@ -31,6 +31,9 @@ with tempfile.TemporaryDirectory() as tmp:
     # against its own independently reproduced arrays, not substituted in the release.
 for name,h in json.loads((root/'WEBSITE_RELEASE.json').read_text()).items():
     assert hashlib.sha256((root/name).read_bytes()).hexdigest()==h,name
+for name in ['app.js','style.css']:
+    version=hashlib.sha256((root/'web'/name).read_bytes()).hexdigest()[:12]
+    assert f'{name}?v={version}' in (root/'web/index.html').read_text(),name
 report=dict(passed=True,max_fresh_array_differences=diffs,rtol=1e-8,atol=1e-8,published_assets_unchanged=True)
 (root/'PORTABILITY_REPORT.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps(report,indent=2))

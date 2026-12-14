@@ -18,3 +18,5 @@
 Notclaimed:VoiceOver speech,fullkeyboard-onlyaudit,OSreducedmotionemulation,200%browserzoom,printrender,renderedSVGcontrast,orfullUIskillcompliance. NoWYSIWYG/sourceeditor supplied inthisevidenceapplication. First official performance request remains pending until publication.
 
 Opening example changed after the first successful release to T112: largest MUexcess for seed11/Q3, explicitly disclosed in the page. This is illustrative selection after outcomes, not a new scientific cohort or claim. Original default T000 and T001 were inspected hosted and were near-ties; both remain selectable.
+
+A returning-browser finalcheck saw newHTMLdisclosure with oldunversionedJSdefaultT000, despitefreshHTTPapp.js containingindex112. Pagescacheheadermax-age600. Content-hashed queryversions nowbindHTMLtoitsJS/CSS. SamebrowserreloadmustverifyT112beforefinalcompletion. Prior13bodyexactproofatfd33bf6isretained;contentservedatitsbareURLswasnotwrong.
