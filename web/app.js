@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id), names={mu:'Continue MU',epsilon_mu:'Epsilon + MU',one_pg_mu:'One PG + MU',pg:'Projected gradient'},colors={mu:'#8e321f',epsilon_mu:'#735014',one_pg_mu:'#245f80',pg:'#345a23'};
-let seed=11,q=3,method='pg',group,index=0,epoch=0,frame,cache=new Map();
+let seed=11,q=3,method='pg',group,index=112,epoch=0,frame,cache=new Map();
 const fmt=x=>Math.abs(x)<1e-12?'≈ 0':x.toExponential(4);
 const current=()=>group.cases[index];
 const noteKey=()=>`coefficient-restart:${current().id}`;

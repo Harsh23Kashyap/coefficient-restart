@@ -16,3 +16,5 @@
 - Quantization display repaired:3intervals means4values;15intervals means16values. Frozen experiment unchanged.
 
 Notclaimed:VoiceOver speech,fullkeyboard-onlyaudit,OSreducedmotionemulation,200%browserzoom,printrender,renderedSVGcontrast,orfullUIskillcompliance. NoWYSIWYG/sourceeditor supplied inthisevidenceapplication. First official performance request remains pending until publication.
+
+Opening example changed after the first successful release to T112: largest MUexcess for seed11/Q3, explicitly disclosed in the page. This is illustrative selection after outcomes, not a new scientific cohort or claim. Original default T000 and T001 were inspected hosted and were near-ties; both remain selectable.
