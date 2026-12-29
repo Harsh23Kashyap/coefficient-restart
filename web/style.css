@@ -2,3 +2,8 @@
 
 #loss-chart{overflow-x:auto;max-width:100%;min-width:0}#loss-chart svg{min-width:calc(640px * var(--font-scale))}.opening>*{min-width:0}.fine,nav,.bench-head p,figcaption,table,dt,.step button{font-size:calc(14px * var(--font-scale))}input[type=range],summary{min-height:44px}
 h1{overflow-wrap:anywhere}#loss-chart svg text{font-size:14px}
+/* Reserve the saved-run layout while its data is loading. */
+#results[hidden]{display:block!important;visibility:hidden;pointer-events:none}
+#source-image,#reconstruction,#residual{aspect-ratio:1}
+#loss-chart{aspect-ratio:640/290}
+#sample{width:22em;max-width:100%}
