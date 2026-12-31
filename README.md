@@ -8,7 +8,7 @@ The practical result favors a standard method: continuous projected gradient rea
 
 ## Reproduce locally
 
-Python3.12+ and pinned NumPy. Source inputs are included under CC BY 4.0 with attribution; no accounts/models are required.
+Use Python 3.12 or newer and the pinned NumPy version. The source inputs are included under CC BY 4.0 with attribution. No accounts or models are required. Use a disposable checkout for these commands because they rewrite saved arrays, the site projection, and release metadata.
 
 ```sh
 python3 -m venv .venv
@@ -24,8 +24,8 @@ OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 .venv/bin/python check.py
 
 ## Sources and credit
 
-- Daniel D. Lee and H. Sebastian Seung (1999), *Learning the parts of objects by non-negative matrix factorization*, Nature 401:788–791, DOI10.1038/44565.
+- Daniel D. Lee and H. Sebastian Seung (1999), *Learning the parts of objects by non-negative matrix factorization*, Nature 401:788–791, DOI 10.1038/44565.
 - Lee and Seung (2000), [Algorithms for Non-negative Matrix Factorization](https://proceedings.neurips.cc/paper/2000/hash/f9d1152547c0bde01830b7e8bd60024c-Abstract.html), NeurIPS 13.
-- E. Alpaydin and C. Kaynak (1998), Optical Recognition of Handwritten Digits, UCI, DOI10.24432/C50P49, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See[data attribution](data/ATTRIBUTION.md). Displayed reconstructions are modifications.
+- E. Alpaydin and C. Kaynak (1998), Optical Recognition of Handwritten Digits, UCI, DOI 10.24432/C50P49, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data attribution](data/ATTRIBUTION.md). Displayed reconstructions are modifications.
 
 No author implementation or paper PDF is redistributed. Standard optimization components, fixed dictionary, finite sample; no classification, population generalization or joint-NMF global-optimality claim.
